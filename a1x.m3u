@@ -29,9 +29,9 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv10__vtv360p-h264/index.
 #EXTINF:-1 tvg-id="vietnamtoday" tvg-name="Vietnam Today" tvg-logo="https://i.imgur.com/N98I4NW.png" group-title="VTV",Vietnam Today
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vietnamtoday__vtv360p-h264/index.m3u8
 
-#EXTINF:-1 group-title="VTVgo" tvg-logo="https://ibb.co/WYgWRQY",Vui vẻ
+#EXTINF:-1 group-title="VTVgo" tvg-logo="https://i.imgur.com/7mJg1Q2.png",Vui vẻ
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-vui-ve/480p/index.m3u8
-#EXTINF:-1 group-title="VTVgo" tvg-logo="https://ibb.co/WYgWRQY",Gameshow
+#EXTINF:-1 group-title="VTVgo" tvg-logo="https://i.imgur.com/7mJg1Q2.png",Gameshow
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-game-show/480p/index.m3u8
 
 #EXTINF:-1 tvg-id="htv1" group-title="HTV" tvg-logo="https://i.imgur.com/KEMSBD3.png",HTV1 HD
@@ -59,5 +59,5 @@ http://media.kythuatvov.vn:60003/;stream
 http://media.kythuatvov.vn:61005/;stream
 #EXTINF:-1 group-title="VOV" tvg-id="vovgthn" tvg-logo="https://i.imgur.com/OIzhtBi.png" radio="true",VOV GT HANOI
 http://media.kythuatvov.vn:8025/;stream
-#EXTINF:-1 group-title="VOV" tvg-id="vovgthn" tvg-logo="https://i.imgur.com/OIzhtBi.png" radio="true",VOV Sonata
+#EXTINF:-1 group-title="VOV" tvg-id="vovsonata" tvg-logo="https://i.imgur.com/fLApcU6.png" radio="true",VOV Sonata
 http://media.kythuatvov.vn:60086/;stream
